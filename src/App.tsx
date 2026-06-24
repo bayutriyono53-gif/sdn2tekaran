@@ -1401,8 +1401,8 @@ export default function App() {
   const [teachers, setTeachers] = useState<Teacher[]>([]);
   const [articles, setArticles] = useState<Article[]>([]);
   const [stats, setStats] = useState<Stat[]>([]);
-  const [schoolName, setSchoolName] = useState('SD Harapan Bangsa');
-  const [heroImage, setHeroImage] = useState('https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+  const [schoolName, setSchoolName] = useState('SD Negeri 2 Tekaran');
+  const [heroImage, setHeroImage] = useState('https://unsplash.com/id/foto/KKHfarYQul8=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
   const [visi, setVisi] = useState('Terwujudnya peserta didik yang beriman, cerdas, terampil, mandiri, dan berwawasan global.');
   const [misi, setMisi] = useState([
     'Melaksanakan pembelajaran yang aktif, kreatif, dan menyenangkan.',
@@ -1536,9 +1536,13 @@ export default function App() {
       // Mock Data Fallback (Only if LocalStorage is also empty)
       if (!localStorage.getItem('teachers')) {
         const mockTeachers = [
-          { id: 1, name: 'Budi Santoso', position: 'Kepala Sekolah', photoUrl: 'https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
-          { id: 2, name: 'Siti Aminah', position: 'Guru Matematika', photoUrl: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
-          { id: 3, name: 'Ahmad Rizki', position: 'Guru Olahraga', photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' }
+          { id: 1, name: 'Tri Warsito, S.Pd., M.Pd., position: 'Kepala Sekolah', photoUrl: 'https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
+          { id: 2, name: 'Endang Daryanti, S.pd.SD', position: 'Guru Kelas 1', photoUrl: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' },
+          { id: 3, name: 'Ninuk Dwi Septiari, S.Pd.SD', position: 'Guru Kelas 2', photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' }
+          { id: 4, name: 'Silvian Risky Pradira Susilo, S.Pd', position: 'Guru Kelas 3', photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' }
+          { id: 5, name: 'Niswah Kumalawati', position: 'Guru Kelas 4', photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' }
+          { id: 3, name: 'Bayu Triyono, S.Pd', position: 'Guru Kelas 5', photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' }
+          { id: 3, name: 'Chusnul Dwi Chotimah, S.Pd', position: 'Guru PAI', photoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80' }
         ];
         setTeachers(mockTeachers);
         localStorage.setItem('teachers', JSON.stringify(mockTeachers));
